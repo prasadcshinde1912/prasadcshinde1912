@@ -1,6 +1,6 @@
 # Hi, I'm Prasad Shinde 👋
 
-**Co-founder & CEO of SkillSwaps · Computer & IoT student · Open-source builder**
+**Computer & IoT student · Open-source builder**
 
 I build practical software at the intersection of AI, web development and human-centered design. I enjoy taking an idea from a prototype to a product people can actually use.
 
